@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dale Ruiz - Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="../css/portfolio.css">
+</head>
+<body>
+  <header>
+    <div class="navlogo">
+    <img src="../assets/logo.png" alt="Logo" class="logo">
+    </div>
+    <nav>
+    <div class="navlink">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#artists">Artists</a>
+    </div>
+    </nav>
+  </header>
+
+  <section class="artist-profile">
+    <img src="../assets/1x1/RUIZ.jpg" alt="Dale">
+    <div>
+      <h2>Dale Ruiz</h2>
+      <p><strong>Specialty:</strong> Digital Art, Traditional Art</p>
+      <p>Frustrated student artist with the talent and the skills to conceptualize and make creative works.</p>
+      <p><strong>Services:</strong> Stickers, Posters, Digital Designs, Fake IDs</p>
+    </div>
+  </section>
+
+  <section class="carousel-section">
+    <h3>Traditional Artworks & Digital Artworks</h3>
+    <div class="carousel-container">
+      <div class="swiper mySwiper">
+        <div class="carousel-label">Traditional Artworks</div>
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="../assets/portfolio/Dale/Trad/Trad_dale1.jpg" onclick="showModal('Trad_dale1', '', '../assets/portfolio/Dale/Trad/Trad_dale1.jpg')">
+          </div>
+          <div class="swiper-slide">
+            <img src="../assets/portfolio/Dale/Trad/Trad_dale2.jpg" onclick="showModal('Trad_dale2', '', '../assets/portfolio/Dale/Trad/Trad_dale2.jpg')">
+          </div>
+          <div class="swiper-slide">
+            <img src="../assets/portfolio/Dale/Trad/Trad_dale3.jpg" onclick="showModal('Trad_dale3', '', '../assets/portfolio/Dale/Trad/Trad_dale3.jpg')">
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+
+      <div class="swiper mySwiper">
+        <div class="carousel-label">Digital Artworks</div>
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="../assets/portfolio/Dale/Digital/Digital_dale1.png" onclick="showModal('Digital_dale1', '', '../assets/portfolio/Dale/Digital/Digital_dale1.png')">
+          </div>
+          <div class="swiper-slide">
+            <img src="../assets/portfolio/Dale/Digital/Digital_dale2.jpg" onclick="showModal('Digital_dale2', '', '../assets/portfolio/Dale/Digital/Digital_dale2.jpg')">
+          </div>
+          <div class="swiper-slide">
+            <img src="../assets/portfolio/Dale/Digital/Digital_dale3.jpg" onclick="showModal('Digital_dale3', '', '../assets/portfolio/Dale/Digital/Digital_dale3.jpg')">
+          </div>
+          <div class="swiper-slide">
+            <img src="../assets/portfolio/Dale/Digital/Digital_dale4.png" onclick="showModal('Digital_dale4', '', '../assets/portfolio/Dale/Digital/Digital_dale4.png')">
+          </div>
+          <div class="swiper-slide">
+            <img src="../assets/portfolio/Dale/Digital/Digital_dale5.png" onclick="showModal('Digital_dale5', '', '../assets/portfolio/Dale/Digital/Digital_dale5.png')">
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </div>
+  </section>
+
+   <footer>
+    <p><strong>Artistry in every pixel, precision in every line.</strong></p>
+    <p>Contact: design.alt.control@gmail.com</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="imageModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <img id="modalImage" src="" alt="">
+      <p id="modalDescription"></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+  <script>
+    const swipers = document.querySelectorAll('.mySwiper');
+    swipers.forEach(swiper => {
+      new Swiper(swiper, {
+        loop: true,
+        navigation: {
+          nextEl: swiper.querySelector('.swiper-button-next'),
+          prevEl: swiper.querySelector('.swiper-button-prev'),
+        },
+      });
+    });
+
+    function showModal(title, description, imageUrl) {
+      document.getElementById('modalTitle').innerText = title;
+      document.getElementById('modalDescription').innerText = description;
+      document.getElementById('modalImage').src = imageUrl;
+      document.getElementById('imageModal').style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('imageModal').style.display = 'none';
+    }
+  </script>
+</body>
+</html>

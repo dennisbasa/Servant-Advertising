@@ -1,0 +1,145 @@
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    transition: all 0.3s ease;
+    background: var(--bg-surface);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+
+    z-index: 1000;
+}
+
+.nav-bar {
+    max-width: 1500px;
+    height: 100%;
+    margin: auto;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO */
+.logo a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--brand-orange);
+    font-weight: 600;
+    font-size: clamp(14px, 2vw, 18px);
+}
+
+.logo img {
+    width: clamp(150px, 4vw, 40px);
+}
+
+/* NAV LINKS */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links li a {
+    position: relative;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-primary);
+    text-decoration: none;
+    padding: 12px 16px;
+    transition: 0.3s ease;
+}
+
+.nav-links li a::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 8px;
+    transform: translateX(-50%);
+    height: 2px;
+    width: 24px;
+    background: var(--brand-orange);
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.nav-links li:hover a::before {
+    opacity: 1;
+}
+
+.nav-links li a.active {
+    background: rgba(239, 100, 39, 0.15);
+    border-radius: 8px;
+    color: var(--brand-orange);
+}
+
+/* ICONS */
+.darkLight-searchBox {
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.darkLight-searchBox .dark-light,
+.darkLight-searchBox .searchBox {
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    margin: 0 5px;
+}
+
+.dark-light i,
+.searchBox i {
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    position: absolute;
+}
+
+/* DARK-LIGHT MODE TOGGLE */
+.dark-light i.sun{
+    opacity: 0;
+    pointer-events: none;
+}
+.dark-light.active i.sun{
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.dark-light.active i.moon{
+    opacity: 0;
+    pointer-events: auto;
+}
+
+.searchBox i.cancel{
+    opacity: 0;
+    pointer-events: auto;
+}
+
+
+
+/* HAMBURGER */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    color: var(--brand-orange);
+    cursor: pointer;
+}
+.hamburger.active {
+    background: #000;
+    color: #fff;
+}

@@ -1,0 +1,44 @@
+:root {
+        /* PRIMARY */
+    --brand-orange: hsl(18, 90%, 52%);      /* main color */
+    --brand-orange-hover: hsl(18, 90%, 45%);
+    --brand-tan: #eebb93;
+
+    /* BACKGROUNDS */
+    --bg-main: #F8F9FA;                    /* main background */
+    --bg-surface: #FFFFFF;                 /* cards, navbar */
+    --bg-muted: #E5E7EB;      
+    --bg-surface-hover: #e0e1e4;    /* subtle sections */
+
+    /* TEXT */
+    --text-primary: #1A1C1E;
+    --text-secondary: #525358;
+    --text-inverse: #FFFFFF;
+
+    /* UI ELEMENTS */
+    --pill-bg: #E5E7EB;
+    --navbar-bg: #FFFFFF;
+    --card-bg: #FFFFFF;
+    --border-color: #E5E7EB;
+    /* CTA */
+    --cta-bg: var(--brand-orange);
+    --cta-text: #FFFFFF;
+
+    /* SHADOW */
+    --shadow-soft: rgba(0, 0, 0, 0.08);
+    --shadow-strong: rgba(0, 0, 0, 0.15);
+
+
+    /* DARK MODE */
+    --bg-dark-main: #0F172A;
+    --bg-dark-surface: #1E293B;
+    --bg-dark-muted: #334155;
+    --bg-dark-surface-hover: #2A3A52;
+
+    --text-dark-primary: #E2E8F0;
+    --text-dark-secondary: #94A3B8;
+
+    --shadow-dark: rgba(0, 0, 0, 0.4);
+
+    --header-size : clamp(2rem, 4vw, 3.5rem);
+}

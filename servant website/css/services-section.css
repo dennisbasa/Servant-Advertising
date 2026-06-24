@@ -1,0 +1,87 @@
+.services-section{
+    background-color: var(--bg-surface);
+    padding: 50px 10px;
+}
+
+.services-section h2{
+    color: var(--brand-orange);
+    text-align: center;
+    font-size: var(--header-size);
+}
+.services-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+    gap: 32px; 
+    padding: 20px;
+    max-width: 1300px;
+    margin: 0 auto;   
+    @media(max-width: 768px){
+        grid-template-columns: 1fr;
+    }
+}
+
+.services-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px 0 0 0;
+    background: var(--bg-main);
+    border: 1px solid var(--border-color, #eaeaea);
+    box-shadow: 0 4px 15px var(--shadow-soft, rgba(0, 0, 0, 0.05));
+    overflow: hidden;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.services-card .carousel-container .carousel-button{
+    position: absolute;
+    top: 40%;
+}
+.card-heading{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    padding: 0 0 5px 15px;
+}
+.card-heading i{
+    font-size: 37px;
+    background: linear-gradient(var(--brand-orange), var(--brand-tan));
+
+    background-clip: text;
+    color: transparent; 
+}
+
+.card-heading h2{
+    color: var(--text-primary);
+    font-weight: 700;
+    font-size: 2.5vh;
+    letter-spacing: -0.5px; /* Tightens up modern geometric fonts beautifully */
+
+}
+
+.services-card .carousel-container {
+  
+    border-radius: 6px;
+    height: 300px; 
+    box-shadow: 0 10px 25px var(--shadow-strong);
+}
+
+/* 3. OPTIONAL: Reduce arrow button position slightly so it centers over the smaller image area */
+.services-card .carousel-button {
+    top: 32%; 
+}
+
+/* 4. OPTIONAL: Scale down font sizes slightly so text fits nicely in a smaller card footprint */
+.services-card .carousel-slide .slide-caption h3 {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+.services-card .carousel-slide .slide-caption{
+    background: var(--bg-main);
+}
+
+@media (max-width: 768px){
+
+}

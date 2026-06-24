@@ -1,0 +1,118 @@
+
+.fadeUp {
+    animation: fadeUp both linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.autoShow{
+    animation: text-appear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 50%;
+}
+
+@keyframes text-appear{
+    from{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes revealUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.scroll-desc {
+    animation: revealUp both linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+
+.scroll-heading {
+    animation: revealUp both linear;
+    animation-timeline: view();
+    animation-range: cover 40% cover 55%;
+}
+
+
+.slide-left-anim {
+    animation: slide-left both;
+    animation-timeline: view(95% 15%);
+}
+
+@keyframes slide-left {
+    from {
+        opacity: 0;
+        transform: translateX(100px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+.slide-right-anim {
+    animation: slide-right both;
+    animation-timeline: view(80% 5%);
+}
+
+@keyframes slide-right {
+    from {
+        opacity: 0;
+        transform: translateX(-100px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+.slide-up-anim{
+    animation: slide-up both;
+    animation-timeline: view(80% 30%);
+}
+
+@keyframes slide-up{
+    from{
+        opacity: 0;
+        transform: translateY(100px) scale(0.85);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.carousel-scroll-anim{
+    animation: carousel-slide-up both;
+    animation-timeline: view();
+}
+
+@keyframes carousel-slide-up{
+    from{
+        
+    }
+}

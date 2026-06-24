@@ -1,0 +1,77 @@
+/* SECTION */
+.about-us {
+    padding: 80px 20px;
+    background: var(--bg-main);
+    transition: background 0.3s ease;
+}
+
+/* CONTAINER */
+.about-us-container {
+    width: min(1100px, 90%);
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+/* TEXT SIDE */
+.about-text h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: var(--brand-orange);
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: var(--text-primary);
+    line-height: 1.8;
+}
+
+/* CARDS SIDE */
+.about-cards {
+    display: grid;
+    gap: 20px;
+}
+
+/* CARD STYLE */
+.card {
+    padding: 25px;
+    border-radius: 14px;
+    background: var(--bg-surface);
+    box-shadow: 0 10px 25px var(--shadow-soft);
+    line-height: 1.8;
+    transition: transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}   
+
+/* subtle accent line */
+.card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background: var(--brand-orange);
+}
+
+/* hover effect */
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px var(--shadow-strong);
+    background: var(--bg-surface-hover);
+}
+
+/* TEXT */
+.card h3 {
+    margin-bottom: 10px;
+    color: var(--text-primary);
+}
+
+.card p {
+color: var(--text-secondary);
+font-size: 14px;
+}

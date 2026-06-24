@@ -1,0 +1,140 @@
+.hero {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.7),
+                        rgba(0, 0, 0, 0.7)),
+        url("../IMG20260528130624.jpg") center/cover no-repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+ 
+}
+
+.hero-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* Text */
+.hero .quote {
+    flex: 1;
+    text-align: center;
+}
+
+.hero .quote h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.2;
+    color: var(--text-inverse);
+    margin-bottom: 20px;
+}
+
+.hero .quote p {
+    font-size: 1.1rem;
+    color: rgb(163, 163, 163);
+    
+}
+/* CAll TO ACTION BTN*/
+.cta-btn {
+    
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 28px;
+    margin-top: 1.5rem;
+    background: linear-gradient(135deg, var(--brand-orange), #c1b036);
+    color: var(--cta-text);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 99px;
+    box-shadow: 0 10px 25px rgba(246, 174, 73, 0.576);
+    transition: 
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(212, 124, 30, 0.564);
+}
+
+.cta-btn:active {
+  transform: translateY(0);
+}
+
+.cta-btn::after {
+  content: "→";
+  transition: transform 0.3s ease;
+}
+
+.cta-btn:hover::after {
+  transform: translateX(8px);
+}
+
+.trusted-stack-container {
+    margin-top: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.stack-label {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.6); /* Softly visible label text */
+    font-weight: 600;
+}
+
+.logo-stack {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px; /* Counteracts the first item's shift if needed */
+}
+
+.logo-item {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(30, 30, 30, 0.85); /* Dark circular base to cut through your background photo */
+    border: 2px solid rgba(255, 255, 255, 0.2); /* Soft ring separator */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* This creates the overlap */
+    margin-left: -20px; 
+    
+    /* Makes them slightly see-through */
+    opacity: 0.95; 
+    
+    /* Smooth transition for hover effects */
+    transition: all 0.3s ease;
+    position: relative;
+    
+    /* Layering order so they stack cleanly left-to-right */
+    z-index: calc(10 - var(--index)); 
+    user-select: none;
+}
+
+.logo-item img {
+ 
+    object-fit: contain;
+    border-radius: 50%;
+ 
+}
+
+/* Fun interactive hover effect */
+.logo-item:hover {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.1);
+    z-index: 99; /* Pops the hovered logo right to the front */
+    border-color: #ff6b00; /* Optional: matches your orange brand button accent */
+}

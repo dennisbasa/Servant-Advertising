@@ -1,0 +1,104 @@
+.pricing-section {
+  padding: 60px 20px;
+  background-color: var(--bg-surface);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+/* Grid Layout */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.pricing-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 35px 25px;
+    box-shadow: 0 10px 30px var(--shadow-strong); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    border: 2px solid transparent;
+
+  
+}
+.pricing-label{
+  color: var(--text-secondary);
+}
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  border-color: var(--brand-orange);
+}
+
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.card-icon i{
+  background: linear-gradient(var(--brand-orange), var(--brand-tan));
+  background-clip: text;
+  color: transparent; 
+  
+}
+
+.pricing-card h3 {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: var(--brand-orange);
+  margin-bottom: 15px;
+}
+
+.price .unit {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: normal;
+}
+
+.description {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 30px;
+  flex-grow: 1; 
+}
+
+.pricing-btn {
+  display: block;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #ff5722, #ff9800);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 25px;
+  transition: opacity 0.2s ease;
+}
+
+.pricing-btn:hover {
+  opacity: 0.9;
+}

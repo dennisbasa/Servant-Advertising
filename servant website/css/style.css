@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+body.dark {
+  /* BACKGROUND SYSTEM  */
+
+    --bg-main: #0B0F14;        /* main background */
+    --bg-surface:  #121823;     /* cards, navbar */
+    --bg-muted: #161D2A;       /* hover / subtle sections */
+    --bg-surface-hover: #2A3A52;    /* hover for cards and navbar */
+    /* TEXT */
+    --text-primary: #E4E6EB;
+    --text-secondary: #B0B3B8;
+
+    --brand-orange: #FF6A1A;
+    --brand-orange-hover: #FF7A33;
+
+    /* UI ELEMENTS */
+    --navbar-bg:  #242526;
+    --card-bg: #161D2A;
+    --pill-bg: #1C2433;
+
+    --border-color: #161718;
+    --shadow-soft: rgba(0, 0, 0, 0.25);
+    --shadow-strong: rgba(0, 0, 0, 0.4);
+
+  
+}
+/* GLOBAL */
+html, body {
+    scroll-behavior: smooth;
+    min-height: 100vh;
+    overflow-x: clip;
+    transition: all 0.3s ease;
+}
+
+ 
+ 
+body{
+    background-color: var(--bg-main);
+    transition: background-color 0.3s ease;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
